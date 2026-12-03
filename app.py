@@ -1,12 +1,7 @@
 def initialiser():
-
     print("Mode complet activé.")
-
-    print("Mode rapide activé.")
-
-    print("Démarrage du système...")
-if __name__ == "__main__":
-    initialiser()
+    print("Mode rapide disponible.")
 def optimiser():
-    resultat = valeur_non_definie * 2
+    valeur = 5
+    resultat = valeur * 2
     print(resultat)
